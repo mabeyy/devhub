@@ -159,12 +159,88 @@ export const personalProjects: Project[] = [
     },
 ];
 
+export const services = [
+    {
+        title: 'Websites & Landing Pages',
+        lead: 'Launch fast, convert from day one.',
+        description:
+            'Marketing sites and landing pages with eye-catching design, customer reviews, and content that shows up on Google — built to look great on any device.',
+        tags: [
+            'Custom Design',
+            'Mobile-Friendly',
+            'Fast Loading',
+            'Shows Up on Google',
+        ],
+    },
+    {
+        title: 'Web Apps & Online Platforms',
+        lead: 'One person, the whole product.',
+        description:
+            'Complete web applications — sign-up, checkout, a control panel to manage everything, and a secure database holding it all together.',
+        tags: [
+            'Sign-Up & Checkout',
+            'Admin Dashboard',
+            'Secure Database',
+            'Built to Grow',
+        ],
+    },
+    {
+        title: 'Booking & Marketplace Platforms',
+        lead: 'Bookings that just work.',
+        description:
+            'Step-by-step booking with secure payments and calendar sync, plus a back office to manage availability, confirmations, and notifications.',
+        tags: [
+            'Online Booking',
+            'Secure Payments',
+            'Calendar Sync',
+            'Admin Controls',
+        ],
+    },
+    {
+        title: 'Dashboards & Reporting',
+        lead: 'See the numbers that matter.',
+        description:
+            "One dashboard pulling together your revenue, customers, and growth — so you don't have to check five different places for the full picture.",
+        tags: [
+            'Revenue Tracking',
+            'Customer Insights',
+            'Live Reports',
+            'One Dashboard',
+        ],
+    },
+    {
+        title: 'AI Automation & Smart Tools',
+        lead: 'Automate the busywork.',
+        description:
+            'AI-powered tools that handle repetitive tasks for you — generating content, answering questions, and keeping your customer records up to date automatically.',
+        tags: [
+            'AI Content Tools',
+            'Smart Chat Assistants',
+            'Automated Workflows',
+            'CRM Automation',
+        ],
+    },
+    {
+        title: 'Reliability & Maintenance',
+        lead: 'Ships fast, stays up.',
+        description:
+            'Round-the-clock error alerts, secure access controls, and reliable hosting — so things keep running smoothly after launch, not just on day one.',
+        tags: [
+            'Error Alerts',
+            'Secure Access',
+            'Reliable Hosting',
+            'Ongoing Support',
+        ],
+    },
+];
+
 export const navItems = [
     { id: 'top', label: 'Home' },
+    { id: 'services', label: 'Services' },
     { id: 'experience', label: 'Experience' },
     { id: 'projects', label: 'Company' },
     { id: 'personal', label: 'Personal' },
-    { id: 'skills', label: 'Skills' },
+    { id: 'skills', label: 'Technologies' },
     { id: 'contact', label: 'Contact' },
 ];
 

@@ -5,6 +5,7 @@ import { ExperienceSection } from '@/components/portfolio/sections/experience-se
 import { HeaderNav } from '@/components/portfolio/sections/header-nav';
 import { HeroSection } from '@/components/portfolio/sections/hero-section';
 import { PersonalProjectsSection } from '@/components/portfolio/sections/personal-projects-section';
+import { ServicesSection } from '@/components/portfolio/sections/services-section';
 import { SiteFooter } from '@/components/portfolio/sections/site-footer';
 import { SkillsSection } from '@/components/portfolio/sections/skills-section';
 import { Toaster } from '@/components/ui/sonner';
@@ -35,6 +36,7 @@ export default function Portfolio() {
                             onToggleTheme={toggleTheme}
                         />
                         <HeroSection />
+                        <ServicesSection />
                         <ExperienceSection />
                         <CompanyProjectsSection />
                         <PersonalProjectsSection />
