@@ -16,7 +16,7 @@ export function HeroPortrait({ rows }: { rows: [string, ReactNode][] }) {
         <figure className="relative mx-auto w-full max-w-[13.5rem] sm:max-w-[15rem] lg:mr-0">
             <div
                 aria-hidden
-                className="absolute -inset-5 -z-10 rounded-full bg-gradient-to-tr from-brand-500/25 via-amber-300/15 to-transparent blur-2xl"
+                className="absolute -inset-5 -z-10 rounded-full bg-gradient-to-tr from-brand-500/25 via-sky-300/15 to-transparent blur-2xl"
             />
             <div className="overflow-hidden rounded-2xl border border-stone-200 bg-stone-50 shadow-sm dark:border-stone-800 dark:bg-stone-900/60 dark:shadow-none">
                 <div className="relative aspect-square overflow-hidden bg-stone-100 dark:bg-stone-200">

@@ -14,7 +14,7 @@
         --popover: 36 27% 97%;
         --popover-foreground: 30 6% 18%;
 
-        --primary: 15 60% 60%;
+        --primary: 217 91% 60%;
         --primary-foreground: 36 30% 98%;
 
         --secondary: 30 20% 92%;
@@ -31,7 +31,7 @@
 
         --border: 30 15% 87%;
         --input: 30 15% 87%;
-        --ring: 15 60% 60%;
+        --ring: 217 91% 60%;
 
         --radius: 0.5rem;
     }
@@ -47,7 +47,7 @@
         --popover: 30 6% 14%;
         --popover-foreground: 35 25% 95%;
 
-        --primary: 15 60% 60%;
+        --primary: 217 91% 60%;
         --primary-foreground: 30 6% 14%;
 
         --secondary: 30 6% 22%;
@@ -64,7 +64,7 @@
 
         --border: 30 5% 22%;
         --input: 30 5% 22%;
-        --ring: 15 60% 60%;
+        --ring: 217 91% 60%;
     }
 }
 
