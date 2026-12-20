@@ -6,8 +6,8 @@
 
         <title inertia>{{ config('app.name', 'Laravel') }}</title>
 
-        <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-        <link rel="alternate icon" href="/favicon.ico">
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2">
+        <link rel="alternate icon" href="/favicon.ico?v=2">
 
         <script>
             // Apply theme before paint to prevent flash. Defaults to system.
